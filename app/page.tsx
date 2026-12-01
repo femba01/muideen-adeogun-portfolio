@@ -229,7 +229,7 @@ export default function Home() {
                 </a>
                 <a
                   className="button button-secondary"
-                  href="/documents/Muideen_Adeogun_Frontend_Engineer.pdf"
+                  href="/documents/Muideen_Adeogun_Frontend_Engineer_Resume.pdf"
                   download
                 >
                   Download résumé <span aria-hidden="true">↓</span>
